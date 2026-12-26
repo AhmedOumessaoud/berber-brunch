@@ -1,0 +1,46 @@
+{
+  "method": "Built-in imagegen",
+  "header": "Generate a polished wide website header banner for BERBER BRUNCH restaurant in Dades Valley, Morocco. Match the attached reference visual direction: black horizontal wood background, ornate silver Moroccan teapot and glass of mint tea at far left with warm Amazigh textile strip, golden Amazigh yaz symbol to left of central branding, photorealistic red Dades mountains, kasbah and lush green valley on right. Exact central text, crisply readable: 'BERBER' white serif above 'BRUNCH' orange serif; below 'Café & Restaurant'; next line 'DADES VALLEY / VALLÉE DU DADÈS'; bottom orange brush ribbon 'Saveurs authentiques du Maroc'. Landscape banner about 4:1. CRITICAL: absolutely no language selector, no French flag, no buttons, no cart, no UI widgets, no pills, no language abbreviation anywhere. Top right shows only landscape, leaving natural space for separate HTML controls. Render only the banner, no menu or cards.",
+  "drinks": [
+    {
+      "id": 16,
+      "subject": "Traditional Moroccan mint tea in a clear ornate Moroccan tea glass with fresh mint leaves, small silver teapot beside it",
+      "style": "Professional photorealistic individual beverage menu photo; warm dark walnut table; blurred warm brown Moroccan cafe; warm natural side light; landscape 4:3; centered complete vessel; no text, logo or watermark."
+    },
+    {
+      "id": 17,
+      "subject": "Single espresso in a small white ceramic cup and saucer, dark coffee with crema",
+      "style": "Professional photorealistic individual beverage menu photo; warm dark walnut table; blurred warm brown Moroccan cafe; warm natural side light; landscape 4:3; centered complete vessel; no text, logo or watermark."
+    },
+    {
+      "id": 18,
+      "subject": "Moroccan nous-nous, equal parts hot coffee and milk in a small clear glass, no ice",
+      "style": "Professional photorealistic individual beverage menu photo; warm dark walnut table; blurred warm brown Moroccan cafe; warm natural side light; landscape 4:3; centered complete vessel; no text, logo or watermark."
+    },
+    {
+      "id": 19,
+      "subject": "Cappuccino in a white ceramic cup with milk foam and simple rosetta latte art",
+      "style": "Professional photorealistic individual beverage menu photo; warm dark walnut table; blurred warm brown Moroccan cafe; warm natural side light; landscape 4:3; centered complete vessel; no text, logo or watermark."
+    },
+    {
+      "id": 20,
+      "subject": "Freshly squeezed orange juice in a clear glass with fresh orange halves",
+      "style": "Professional photorealistic individual beverage menu photo; warm dark walnut table; blurred warm brown Moroccan cafe; warm natural side light; landscape 4:3; centered complete vessel; no text, logo or watermark."
+    },
+    {
+      "id": 21,
+      "subject": "Creamy banana smoothie in a clear glass, fresh banana beside the glass",
+      "style": "Professional photorealistic individual beverage menu photo; warm dark walnut table; blurred warm brown Moroccan cafe; warm natural side light; landscape 4:3; centered complete vessel; no text, logo or watermark."
+    },
+    {
+      "id": 22,
+      "subject": "Creamy pale green avocado smoothie in a clear glass, avocado half beside the glass",
+      "style": "Professional photorealistic individual beverage menu photo; warm dark walnut table; blurred warm brown Moroccan cafe; warm natural side light; landscape 4:3; centered complete vessel; no text, logo or watermark."
+    },
+    {
+      "id": 23,
+      "subject": "One unbranded clear 500 ml mineral water bottle with blue cap and a small clear glass of water, absolutely no text on bottle",
+      "style": "Professional photorealistic individual beverage menu photo; warm dark walnut table; blurred warm brown Moroccan cafe; warm natural side light; landscape 4:3; centered complete vessel; no text, logo or watermark."
+    }
+  ]
+}

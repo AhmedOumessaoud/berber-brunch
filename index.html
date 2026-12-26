@@ -1,0 +1,210 @@
+﻿<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#30251e" />
+    <title>Berber Brunch · Dades Valley</title>
+    <meta
+      name="description"
+      content="Saveurs authentiques du Maroc. Découvrez les brunchs, petits-déjeuners et boissons de Berber Brunch, vallée du Dadès."
+    />
+    <meta property="og:title" content="Berber Brunch · Dades Valley" />
+    <meta
+      property="og:description"
+      content="Saveurs authentiques du Maroc — de nos montagnes à votre table."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="reference.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Berber Brunch",
+        "servesCuisine": "Moroccan",
+        "description": "Café & Restaurant — Dades Valley",
+        "currenciesAccepted": "MAD"
+      }
+    </script>
+    <script defer src="catalogue.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#menu" data-i18n="skip">Aller au menu</a>
+    <header>
+      <a class="brand" href="#"
+        ><span class="mark" aria-hidden="true">ⵣ</span
+        ><span
+          >BERBER <b>BRUNCH</b
+          ><small>CAFÉ & RESTAURANT · DADES VALLEY</small></span
+        ></a
+      >
+      <div class="header-actions">
+        <label class="sr-only" for="language" data-i18n="language">Langue</label
+        ><span class="language-control"
+          ><img
+            id="language-flag"
+            src="images/icons/flag-fr.svg"
+            alt=""
+            width="28"
+            height="20"
+          /><select id="language" aria-label="Langue">
+            <option value="fr">FR</option>
+            <option value="en">EN</option>
+            <option value="es">ES</option>
+            <option value="it">IT</option>
+          </select></span
+        ><button class="cart-icon" id="open-cart" aria-label="Panier">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path
+              d="M3 3h2l3 12h11l2-9H6M9 20h.01M18 20h.01"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            /></svg
+          ><span id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow" data-i18n="place"
+            >AU CŒUR DE LA VALLÉE DU DADÈS</span
+          >
+          <h1 data-i18n="hero">Un brunch.<br />Tout un voyage.</h1>
+          <p data-i18n="slogan">Saveurs authentiques du Maroc</p>
+          <a class="primary" href="#menu" data-i18n="discover"
+            >Découvrir le menu</a
+          >
+          <div class="hero-note">
+            <span>ⵣ</span>
+            <p data-i18n="mountains">De nos montagnes à votre table.</p>
+          </div>
+        </div>
+        <div class="hero-visual" role="img" aria-label="Brunch marocain">
+          <div class="photo hero-photo"></div>
+          <span class="visual-label">BERBER BRUNCH <b>ⵣ</b> DADES VALLEY</span>
+        </div>
+      </section>
+      <div class="welcome">
+        <span>◇ ◇ ◇</span>
+        <p data-i18n="welcome">Bienvenue dans la vallée du Dadès !</p>
+        <span>◇ ◇ ◇</span>
+      </div>
+      <nav class="categories" aria-label="Catégories">
+        <div id="category-tabs"></div>
+      </nav>
+      <p class="photo-note" data-i18n="photoNote"></p>
+      <div id="menu" class="menu"></div>
+      <section class="diet">
+        <span class="diet-symbol">♧</span>
+        <div>
+          <h2 data-i18n="eat">Mangez selon vos envies</h2>
+          <p data-i18n="allergies"></p>
+        </div>
+      </section>
+      <section class="order-strip">
+        <span class="delivery-badge" data-i18n="deliveryAvailable"></span
+        ><button id="menu-order" class="order-main">
+          <img
+            class="wa-icon"
+            src="images/icons/whatsapp.svg"
+            alt=""
+            width="34"
+            height="34"
+          /><span data-i18n="orderNow"></span></button
+        ><a class="phone-badge" href="tel:+212662548923">☎ +212 662 548923</a>
+      </section>
+      <section class="how-order">
+        <h2 data-i18n="howOrder"></h2>
+        <div class="order-steps">
+          <p><b>1</b><span data-i18n="stepOne"></span></p>
+          <p><b>2</b><span data-i18n="stepTwo"></span></p>
+          <p><b>3</b><span data-i18n="stepThree"></span></p>
+        </div>
+        <p class="pickup" data-i18n="pickup"></p>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#"
+        ><span class="mark">ⵣ</span
+        ><span>BERBER <b>BRUNCH</b><small>DADES VALLEY</small></span></a
+      >
+      <p data-i18n="mountains"></p>
+      <a
+        id="contact"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n="contact"
+      ></a>
+      <p class="footer-bottom" data-i18n="slogan"></p>
+      <p><a href="credits.html">Crédits photos / Photo credits</a></p>
+    </footer>
+    <button id="cart-bar" class="cart-bar" hidden>
+      <span class="bar-count">0</span><span data-i18n="viewCart"></span
+      ><strong id="bar-total">0 MAD</strong>
+    </button>
+    <dialog id="cart-dialog" aria-labelledby="cart-title">
+      <div class="sheet-head">
+        <div>
+          <span class="eyebrow">BERBER BRUNCH</span>
+          <h2 id="cart-title" data-i18n="yourCart"></h2>
+        </div>
+        <button id="close-cart" class="close" aria-label="Fermer">×</button>
+      </div>
+      <div id="cart-items"></div>
+      <div id="checkout">
+        <div class="total">
+          <span data-i18n="total"></span><strong id="cart-total"></strong>
+        </div>
+        <form id="order-form" novalidate>
+          <fieldset>
+            <legend data-i18n="mode"></legend>
+            <div id="modes" class="modes"></div>
+          </fieldset>
+          <label for="customer" data-i18n="name"></label
+          ><input
+            id="customer"
+            name="customer"
+            autocomplete="name"
+            maxlength="100"
+          />
+          <fieldset id="tables-field">
+            <legend data-i18n="table"></legend>
+            <div id="tables" class="tables"></div>
+          </fieldset>
+          <div id="address-field" hidden>
+            <label for="address" data-i18n="address"></label
+            ><textarea
+              id="address"
+              name="address"
+              autocomplete="street-address"
+              maxlength="500"
+            ></textarea>
+            <p class="delivery-note" data-i18n="deliveryFees"></p>
+          </div>
+          <p id="form-error" class="error" role="alert"></p>
+          <button class="whatsapp" type="submit">
+            <img
+              class="wa-icon"
+              src="images/icons/whatsapp.svg"
+              alt=""
+              width="25"
+              height="25"
+            /><span data-i18n="order"></span>
+          </button>
+          <p class="order-note" data-i18n="orderNote"></p>
+        </form>
+      </div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

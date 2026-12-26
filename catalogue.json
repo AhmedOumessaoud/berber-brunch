@@ -1,0 +1,416 @@
+[
+  {
+    "id": 1,
+    "category": 0,
+    "price": 45,
+    "name": {
+      "fr": "Matinée Amazighe",
+      "en": "Amazigh Morning",
+      "es": "Mañana Amazigh",
+      "it": "Mattina Amazigh"
+    },
+    "description": {
+      "fr": "Pain traditionnel, miel, amlou, huile d’olive, olives, confiture et thé à la menthe.",
+      "en": "Traditional bread, honey, amlou, olive oil, olives, jam and mint tea.",
+      "es": "Pan tradicional, miel, amlou, aceite de oliva, aceitunas, mermelada y té con menta.",
+      "it": "Pane tradizionale, miele, amlou, olio d’oliva, olive, confettura e tè alla menta."
+    },
+    "box": [19, 354, 214, 85]
+  },
+  {
+    "id": 2,
+    "category": 0,
+    "price": 65,
+    "name": {
+      "fr": "Brunch Signature Dadès",
+      "en": "Dades Signature Brunch",
+      "es": "Brunch Signature Dadès",
+      "it": "Brunch Signature Dadès"
+    },
+    "description": {
+      "fr": "Œufs, pains marocains, fromage, olives, fruits de saison et thé ou café.",
+      "en": "Eggs, Moroccan breads, cheese, olives, seasonal fruit and tea or coffee.",
+      "es": "Huevos, panes marroquíes, queso, aceitunas, fruta de temporada y té o café.",
+      "it": "Uova, pani marocchini, formaggio, olive, frutta di stagione e tè o caffè."
+    },
+    "box": [254, 354, 214, 85]
+  },
+  {
+    "id": 3,
+    "category": 0,
+    "price": 120,
+    "name": {
+      "fr": "Brunch berbère à partager (2 pers.)",
+      "en": "Berber Sharing Brunch for Two",
+      "es": "Brunch bereber para dos",
+      "it": "Brunch berbero per due"
+    },
+    "description": {
+      "fr": "Pains, œufs, amlou, miel, olives, fromage, dattes, fruits et deux boissons chaudes.",
+      "en": "Breads, eggs, amlou, honey, olives, cheese, dates, fruit and two hot drinks.",
+      "es": "Panes, huevos, amlou, miel, aceitunas, queso, dátiles, fruta y dos bebidas calientes.",
+      "it": "Pani, uova, amlou, miele, olive, formaggio, datteri, frutta e due bevande calde."
+    },
+    "box": [489, 354, 214, 85]
+  },
+  {
+    "id": 4,
+    "category": 1,
+    "price": 20,
+    "name": {
+      "fr": "Msemen au miel et beurre",
+      "en": "Msemen with Honey and Butter",
+      "es": "Msemen con miel y mantequilla",
+      "it": "Msemen con miele e burro"
+    },
+    "description": {
+      "fr": "Msemen marocain servi avec du miel et du beurre.",
+      "en": "Moroccan layered flatbread served with honey and butter.",
+      "es": "Pan marroquí hojaldrado con miel y mantequilla.",
+      "it": "Pane sfogliato marocchino con miele e burro."
+    },
+    "box": [24, 699, 211, 65]
+  },
+  {
+    "id": 5,
+    "category": 1,
+    "price": 20,
+    "name": {
+      "fr": "Baghrir au miel et beurre",
+      "en": "Baghrir with Honey and Butter",
+      "es": "Baghrir con miel y mantequilla",
+      "it": "Baghrir con miele e burro"
+    },
+    "description": {
+      "fr": "Crêpes mille trous à la semoule, au miel et au beurre.",
+      "en": "Moroccan semolina pancakes with honey and butter.",
+      "es": "Crepes de sémola de mil agujeros con miel y mantequilla.",
+      "it": "Crêpe di semola dai mille fori con miele e burro."
+    },
+    "box": [256, 699, 211, 65]
+  },
+  {
+    "id": 6,
+    "category": 1,
+    "price": 20,
+    "name": {
+      "fr": "Harcha au fromage ou au miel",
+      "en": "Harcha with Cheese or Honey",
+      "es": "Harcha con queso o miel",
+      "it": "Harcha con formaggio o miele"
+    },
+    "description": {
+      "fr": "Galette de semoule avec fromage ou miel.",
+      "en": "Moroccan semolina flatbread with cheese or honey.",
+      "es": "Torta de sémola con queso o miel.",
+      "it": "Focaccia di semola con formaggio o miele."
+    },
+    "box": [488, 699, 211, 65]
+  },
+  {
+    "id": 7,
+    "category": 1,
+    "price": 30,
+    "name": {
+      "fr": "Omelette berbère",
+      "en": "Berber Omelette",
+      "es": "Tortilla bereber",
+      "it": "Omelette berbera"
+    },
+    "description": {
+      "fr": "Omelette berbère aux herbes et aux épices.",
+      "en": "Omelette with herbs and spices.",
+      "es": "Tortilla con hierbas y especias.",
+      "it": "Omelette con erbe e spezie."
+    },
+    "box": [24, 883, 211, 65]
+  },
+  {
+    "id": 8,
+    "category": 1,
+    "price": 40,
+    "name": {
+      "fr": "Œufs au khlii",
+      "en": "Eggs with Khlii",
+      "es": "Huevos con khlii",
+      "it": "Uova con khlii"
+    },
+    "description": {
+      "fr": "Œufs au khlii (viande confite marocaine).",
+      "en": "Eggs with traditional Moroccan preserved meat.",
+      "es": "Huevos con khlii, carne marroquí en conserva.",
+      "it": "Uova con khlii, carne marocchina conservata."
+    },
+    "box": [256, 883, 211, 65]
+  },
+  {
+    "id": 9,
+    "category": 1,
+    "price": 25,
+    "name": {
+      "fr": "Pain à l’amlou et huile d’olive",
+      "en": "Bread with Amlou and Olive Oil",
+      "es": "Pan con amlou y aceite de oliva",
+      "it": "Pane con amlou e olio d’oliva"
+    },
+    "description": {
+      "fr": "Pain accompagné d’amlou et d’huile d’olive.",
+      "en": "Bread served with almond-argan spread and olive oil.",
+      "es": "Pan con pasta de almendras y argán y aceite de oliva.",
+      "it": "Pane con crema di mandorle e argan e olio d’oliva."
+    },
+    "box": [488, 883, 211, 65]
+  },
+  {
+    "id": 10,
+    "category": 2,
+    "price": 35,
+    "name": {
+      "fr": "Shakshuka",
+      "en": "Shakshuka",
+      "es": "Shakshuka",
+      "it": "Shakshuka"
+    },
+    "description": {
+      "fr": "Œufs mijotés aux tomates, poivrons et épices.",
+      "en": "Eggs cooked with tomatoes, peppers and spices.",
+      "es": "Huevos cocinados con tomate, pimientos y especias.",
+      "it": "Uova cotte con pomodori, peperoni e spezie."
+    },
+    "box": [24, 1141, 211, 56]
+  },
+  {
+    "id": 11,
+    "category": 2,
+    "price": 30,
+    "name": {
+      "fr": "Omelette végétarienne",
+      "en": "Vegetarian Omelette",
+      "es": "Tortilla vegetariana",
+      "it": "Omelette vegetariana"
+    },
+    "description": {
+      "fr": "Omelette végétarienne au fromage et aux herbes.",
+      "en": "Omelette with cheese and herbs.",
+      "es": "Tortilla con queso y hierbas.",
+      "it": "Omelette con formaggio ed erbe."
+    },
+    "box": [256, 1141, 211, 56]
+  },
+  {
+    "id": 12,
+    "category": 2,
+    "price": 35,
+    "name": {
+      "fr": "Pancakes banane et miel",
+      "en": "Pancakes with Banana and Honey",
+      "es": "Pancakes con plátano y miel",
+      "it": "Pancake con banana e miele"
+    },
+    "description": {
+      "fr": "Pancakes à la banane et au miel.",
+      "en": "Pancakes served with banana and honey.",
+      "es": "Pancakes con plátano y miel.",
+      "it": "Pancake con banana e miele."
+    },
+    "box": [488, 1141, 211, 56]
+  },
+  {
+    "id": 13,
+    "category": 2,
+    "price": 35,
+    "name": {
+      "fr": "Yaourt, granola et fruits frais",
+      "en": "Yogurt, Granola and Fresh Fruit",
+      "es": "Yogur, granola y fruta fresca",
+      "it": "Yogurt, granola e frutta fresca"
+    },
+    "description": {
+      "fr": "Yaourt accompagné de granola et de fruits frais.",
+      "en": "Yogurt topped with granola and fresh fruit.",
+      "es": "Yogur con granola y fruta fresca.",
+      "it": "Yogurt con granola e frutta fresca."
+    },
+    "box": [24, 1320, 211, 51]
+  },
+  {
+    "id": 14,
+    "category": 2,
+    "price": 25,
+    "name": {
+      "fr": "Assiette de fruits de saison",
+      "en": "Seasonal Fruit Plate",
+      "es": "Plato de fruta de temporada",
+      "it": "Piatto di frutta di stagione"
+    },
+    "description": {
+      "fr": "Assiette de fruits frais de saison.",
+      "en": "Fresh seasonal fruit.",
+      "es": "Fruta fresca de temporada.",
+      "it": "Frutta fresca di stagione."
+    },
+    "box": [256, 1320, 211, 51]
+  },
+  {
+    "id": 15,
+    "category": 2,
+    "price": 45,
+    "name": {
+      "fr": "Toast à l’avocat et œufs",
+      "en": "Avocado Toast with Eggs",
+      "es": "Tostada de aguacate y huevos",
+      "it": "Toast con avocado e uova"
+    },
+    "description": {
+      "fr": "Tartine à l’avocat et aux œufs.",
+      "en": "Toast topped with avocado and eggs.",
+      "es": "Tostada con aguacate y huevos.",
+      "it": "Pane tostato con avocado e uova."
+    },
+    "box": [488, 1320, 211, 51]
+  },
+  {
+    "id": 16,
+    "category": 3,
+    "price": 12,
+    "name": {
+      "fr": "Thé marocain à la menthe",
+      "en": "Moroccan Mint Tea",
+      "es": "Té marroquí con menta",
+      "it": "Tè marocchino alla menta"
+    },
+    "description": {
+      "fr": "Thé marocain à la menthe.",
+      "en": "Traditional mint tea.",
+      "es": "Té tradicional con menta.",
+      "it": "Tè tradizionale alla menta."
+    },
+    "box": [23, 1569, 157, 57]
+  },
+  {
+    "id": 17,
+    "category": 3,
+    "price": 12,
+    "name": {
+      "fr": "Café / Expresso",
+      "en": "Coffee / Espresso",
+      "es": "Café / Espresso",
+      "it": "Caffè / Espresso"
+    },
+    "description": {
+      "fr": "Café ou expresso.",
+      "en": "Coffee or espresso.",
+      "es": "Café o espresso.",
+      "it": "Caffè o espresso."
+    },
+    "box": [199, 1569, 157, 57]
+  },
+  {
+    "id": 18,
+    "category": 3,
+    "price": 15,
+    "name": {
+      "fr": "Nous-nous",
+      "en": "Nous-nous",
+      "es": "Nous-nous",
+      "it": "Nous-nous"
+    },
+    "description": {
+      "fr": "Café moitié lait, moitié café.",
+      "en": "Moroccan coffee with equal parts milk and coffee.",
+      "es": "Café marroquí con partes iguales de leche y café.",
+      "it": "Caffè marocchino con latte e caffè in parti uguali."
+    },
+    "box": [371, 1569, 157, 57]
+  },
+  {
+    "id": 19,
+    "category": 3,
+    "price": 20,
+    "name": {
+      "fr": "Cappuccino",
+      "en": "Cappuccino",
+      "es": "Capuchino",
+      "it": "Cappuccino"
+    },
+    "description": {
+      "fr": "Expresso avec mousse de lait.",
+      "en": "Espresso with steamed milk foam.",
+      "es": "Espresso con espuma de leche.",
+      "it": "Espresso con schiuma di latte."
+    },
+    "box": [544, 1569, 157, 57]
+  },
+  {
+    "id": 20,
+    "category": 3,
+    "price": 20,
+    "name": {
+      "fr": "Jus d’orange frais",
+      "en": "Fresh Orange Juice",
+      "es": "Zumo de naranja natural",
+      "it": "Spremuta d’arancia fresca"
+    },
+    "description": {
+      "fr": "Jus d’orange fraîchement pressé.",
+      "en": "Freshly squeezed orange juice.",
+      "es": "Zumo de naranja recién exprimido.",
+      "it": "Spremuta d’arancia fresca."
+    },
+    "box": [23, 1721, 157, 57]
+  },
+  {
+    "id": 21,
+    "category": 3,
+    "price": 25,
+    "name": {
+      "fr": "Smoothie banane",
+      "en": "Banana Smoothie",
+      "es": "Batido de plátano",
+      "it": "Frullato di banana"
+    },
+    "description": {
+      "fr": "Smoothie à la banane.",
+      "en": "Banana blended into a smoothie.",
+      "es": "Batido de plátano.",
+      "it": "Frullato di banana."
+    },
+    "box": [199, 1721, 157, 57]
+  },
+  {
+    "id": 22,
+    "category": 3,
+    "price": 30,
+    "name": {
+      "fr": "Smoothie avocat",
+      "en": "Avocado Smoothie",
+      "es": "Batido de aguacate",
+      "it": "Frullato di avocado"
+    },
+    "description": {
+      "fr": "Smoothie crémeux à l’avocat.",
+      "en": "Creamy avocado smoothie.",
+      "es": "Batido cremoso de aguacate.",
+      "it": "Frullato cremoso di avocado."
+    },
+    "box": [371, 1721, 157, 57]
+  },
+  {
+    "id": 23,
+    "category": 3,
+    "price": 8,
+    "name": {
+      "fr": "Eau minérale — 50 cl",
+      "en": "Mineral Water — 50 cl",
+      "es": "Agua mineral — 50 cl",
+      "it": "Acqua minerale — 50 cl"
+    },
+    "description": {
+      "fr": "Eau minérale en bouteille.",
+      "en": "Bottled mineral water.",
+      "es": "Agua mineral embotellada.",
+      "it": "Acqua minerale in bottiglia."
+    },
+    "box": [544, 1721, 157, 57]
+  }
+]
